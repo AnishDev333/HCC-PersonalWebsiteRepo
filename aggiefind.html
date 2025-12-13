@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AggieFIND - Lost & Found Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Aniswar Asokkumar</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="project-hero">
+        <div class="container">
+            <h1>AggieFind</h1>
+            <p class="project-tagline">Unified Lost & Found for NMSU</p>
+            <p class="project-subtitle">A mobile app connecting NMSU students to recover lost items</p>
+            <div class="project-team">
+                <span>Srinivas Madireddy</span>
+                <span>•</span>
+                <span>Aniswar Asokkumar</span>
+                <span>•</span>
+                <span>Zarin Rahman Mohima</span>
+            </div>
+            <div class="project-cta">
+                <a href="https://github.com/zrmohima/aggiefind" target="_blank" class="btn btn-primary">View on GitHub →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabbed Content Section -->
+    <section class="project-content">
+        <div class="container">
+            <!-- Tab Navigation -->
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="overview">Overview</button>
+                <button class="tab-btn" data-tab="problem">The Problem</button>
+                <button class="tab-btn" data-tab="solution">Solution</button>
+                <button class="tab-btn" data-tab="user-study-1">User Study 1</button>
+                <button class="tab-btn" data-tab="user-study-2">User Study 2</button>
+                <button class="tab-btn" data-tab="tech-stack">Tech Stack</button>
+                <button class="tab-btn" data-tab="demo">Demo & Impact</button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tabs-content">
+
+                <!-- Overview Tab -->
+                <div class="tab-content active" id="overview">
+                    <h2>Project Overview</h2>
+                    <p>AggieFind is a community-driven lost and found platform designed specifically for New Mexico State University. The app connects students who have lost belongings with those who have found items, creating a seamless and trustworthy system for item recovery on campus.</p>
+                    
+                    <div class="key-metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-number">18</div>
+                            <div class="metric-label">Participants in Final Study</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">100%</div>
+                            <div class="metric-label">Task Success Rate</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">88.75</div>
+                            <div class="metric-label">SUS Score (Excellent)</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">0</div>
+                            <div class="metric-label">Errors During Testing</div>
+                        </div>
+                    </div>
+
+                    <h3>Key Features</h3>
+                    <ul class="features-list">
+                        <li><strong>🔒 Flexible Privacy:</strong> Users choose return method - direct contact or building intermediary</li>
+                        <li><strong>📍 Smart Location:</strong> Filter by building and date to find items faster</li>
+                        <li><strong>🔍 Search & Filter:</strong> Advanced search by building, item type, and date range</li>
+                        <li><strong>✅ NMSU Authentication:</strong> Secure @nmsu.edu login for campus safety</li>
+                        <li><strong>🤝 Community Trust:</strong> Built on mutual support and helping behavior</li>
+                    </ul>
+                </div>
+
+                <!-- The Problem Tab -->
+                <div class="tab-content" id="problem">
+                    <h2>The Problem</h2>
+                    <p>NMSU campus faced critical challenges with lost and found items:</p>
+                    
+                    <div class="problems-grid">
+                        <div class="problem-card">
+                            <div class="problem-icon">🏢</div>
+                            <h3>Fragmented System</h3>
+                            <p>Lost items end up at various buildings with no centralized tracking or mobile app to start looking. Students don't know where to report or search for items.</p>
+                        </div>
+                        <div class="problem-card">
+                            <div class="problem-icon">🔒</div>
+                            <h3>Privacy Concerns</h3>
+                            <p>Students are hesitant to share contact information publicly, making direct connection between finders and owners difficult.</p>
+                        </div>
+                        <div class="problem-card">
+                            <div class="problem-icon">❓</div>
+                            <h3>Confusion for Finders</h3>
+                            <p>Unclear where to turn in found items reduces helping behavior. Without clear guidelines, found items may be discarded or kept.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution Tab -->
+                <div class="tab-content" id="solution">
+                    <h2>AggieFind Solution</h2>
+                    <p>A unified platform addressing all identified pain points:</p>
+                    
+                    <div class="solution-grid">
+                        <div class="solution-card">
+                            <div class="solution-number">1</div>
+                            <h3>Unified Platform</h3>
+                            <p>Single mobile app for all NMSU campus buildings, creating a centralized lost and found system.</p>
+                        </div>
+                        <div class="solution-card">
+                            <div class="solution-number">2</div>
+                            <h3>Flexible Privacy</h3>
+                            <p>Users can choose their return method: direct contact (optional) or building intermediary (default).</p>
+                        </div>
+                        <div class="solution-card">
+                            <div class="solution-number">3</div>
+                            <h3>Smart Features</h3>
+                            <p>Advanced search, building filters, and NMSU authentication ensure efficient item discovery and campus safety.</p>
+                        </div>
+                    </div>
+
+                    <h3>Development Approach</h3>
+                    <p>The solution evolved through iterative design and user feedback:</p>
+                    <div class="milestone-timeline">
+                        <div class="milestone">
+                            <div class="milestone-marker">M1</div>
+                            <div class="milestone-content">
+                                <h4>Lo-fi Prototypes</h4>
+                                <p>Tested two philosophies: Community Trust vs. AI Assistant</p>
+                            </div>
+                        </div>
+                        <div class="milestone-arrow">→</div>
+                        <div class="milestone">
+                            <div class="milestone-marker">M2</div>
+                            <div class="milestone-content">
+                                <h4>Functional Prototype v1</h4>
+                                <p>Chose hybrid approach based on US1 findings</p>
+                            </div>
+                        </div>
+                        <div class="milestone-arrow">→</div>
+                        <div class="milestone">
+                            <div class="milestone-marker">M3</div>
+                            <div class="milestone-content">
+                                <h4>Enhanced (US1 Feedback)</h4>
+                                <p>Added dual return methods and filters</p>
+                            </div>
+                        </div>
+                        <div class="milestone-arrow">→</div>
+                        <div class="milestone">
+                            <div class="milestone-marker">M4</div>
+                            <div class="milestone-content">
+                                <h4>Validated (US2 Testing)</h4>
+                                <p>Ready for pilot deployment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Study 1 Tab -->
+                <div class="tab-content" id="user-study-1">
+                    <h2>User Study 1: Design Philosophy Validation</h2>
+                    
+                    <div class="study-overview">
+                        <h3>Challenge</h3>
+                        <p>Which design philosophy would users prefer?</p>
+                        
+                        <h3>Study Method</h3>
+                        <p>Within-subjects design with 8 participants, 3 tasks each</p>
+                    </div>
+
+                    <h3>Prototype Comparison</h3>
+                    <div class="prototype-comparison">
+                        <div class="prototype-option">
+                            <h4>Prototype A: Community Trust</h4>
+                            <ul>
+                                <li>Manual control over privacy settings</li>
+                                <li>User-driven group posting</li>
+                                <li>Direct community interaction</li>
+                                <li>User control over all decisions</li>
+                            </ul>
+                        </div>
+                        <div class="prototype-option">
+                            <h4>Prototype B: AI Assistant</h4>
+                            <ul>
+                                <li>AI-powered matching system</li>
+                                <li>Auto-fill capabilities</li>
+                                <li>Confidence scores for matches</li>
+                                <li>Automated assistance</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>Key Findings</h3>
+                    <div class="findings-grid">
+                        <div class="finding-card large">
+                            <div class="finding-stat">62.5%</div>
+                            <div class="finding-label">Preferred Community Trust</div>
+                        </div>
+                        <div class="finding-card">
+                            <div class="finding-stat">8.25</div>
+                            <div class="finding-label">Avg SUS Score / 10</div>
+                        </div>
+                    </div>
+
+                    <h3>Critical Insights</h3>
+                    <div class="insights-box">
+                        <p><strong>Task 2 is Key:</strong> Confusion about where to turn in items significantly reduces helping behavior. Clear workflows are essential.</p>
+                        <p><strong>User Request:</strong> Users want a hybrid approach - AI help available but not mandatory. Users should maintain control while getting assistance when needed.</p>
+                    </div>
+
+                    <h3>Impact on Development</h3>
+                    <p>Based on US1 findings, we decided to:</p>
+                    <ul>
+                        <li>✅ Implement hybrid Community Trust + AI approach</li>
+                        <li>✅ Make AI assistance optional, not forced</li>
+                        <li>✅ Focus on clear workflows for finding/reporting items</li>
+                        <li>✅ Prioritize user control and privacy</li>
+                    </ul>
+                </div>
+
+                <!-- User Study 2 Tab -->
+                <div class="tab-content" id="user-study-2">
+                    <h2>User Study 2: System Validation</h2>
+                    
+                    <h3>Objectives</h3>
+                    <p>Validate the refined prototype with a larger user group (18 participants) to ensure the system meets real-world needs.</p>
+
+                    <h3>Success Metrics</h3>
+                    <div class="success-metrics">
+                        <div class="metric-box">
+                            <div class="metric-value">100%</div>
+                            <div class="metric-desc">Task Success Rate</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">5-11 sec</div>
+                            <div class="metric-desc">Average Task Time</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">88.75</div>
+                            <div class="metric-desc">SUS Score / 100</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">0</div>
+                            <div class="metric-desc">Errors During Tasks</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">100%</div>
+                            <div class="metric-desc">Would Use App</div>
+                        </div>
+                    </div>
+
+                    <h3>SUS Score Interpretation</h3>
+                    <div class="sus-explanation">
+                        <p><strong>What is SUS?</strong> The System Usability Scale (SUS) is an industry-standard questionnaire that measures how easy a system is to use. Users rate 10 statements on a 5-point scale, and the results are converted to a score out of 100.</p>
+                        <p><strong>Our Achievement:</strong> An SUS score of 88.75 out of 100 is considered <strong>EXCELLENT</strong> usability. This puts AggieFind in the top tier of user-friendly systems.</p>
+                    </div>
+
+                    <h3>Core System Features (Validated)</h3>
+                    <div class="core-features-grid">
+                        <div class="feature-detail">
+                            <h4>🔒 Flexible Privacy</h4>
+                            <p><strong>Return Method Options:</strong></p>
+                            <ul>
+                                <li>Direct Contact (optional) - Connect directly with item owner</li>
+                                <li>Building Intermediary (default) - Private information protected</li>
+                            </ul>
+                        </div>
+                        <div class="feature-detail">
+                            <h4>📍 Smart Location Tracking</h4>
+                            <p>Users can specify exact return location and optionally share contact information for direct coordination.</p>
+                        </div>
+                        <div class="feature-detail">
+                            <h4>🔍 Advanced Search</h4>
+                            <p>Filter by building, item type, date range for quick item discovery</p>
+                        </div>
+                        <div class="feature-detail">
+                            <h4>✅ NMSU Authentication</h4>
+                            <p>@nmsu.edu login for security and campus safety without 2FA implementation</p>
+                        </div>
+                    </div>
+
+                    <h3>User Feedback Highlights</h3>
+                    <div class="feedback-highlight">
+                        <p>✓ System is easy to use and intuitive</p>
+                        <p>✓ Clear workflows for both reporting and searching</p>
+                        <p>✓ Privacy controls are effective and reassuring</p>
+                        <p>✓ High confidence in system reliability</p>
+                        <p>✓ Strong willingness to adopt and recommend app</p>
+                    </div>
+
+                    <h3>Readiness Assessment</h3>
+                    <p><strong>Validation Result:</strong> 88.75 SUS + 100% success rate + 0 errors = <strong>READY FOR PILOT DEPLOYMENT</strong></p>
+                    <p>The system has been thoroughly validated and is prepared for real-world testing at NMSU campus.</p>
+                </div>
+
+                <!-- Tech Stack Tab -->
+                <div class="tab-content" id="tech-stack">
+                    <h2>Technology Stack</h2>
+                    <p>AggieFind is built with modern, scalable technologies optimized for mobile and web:</p>
+
+                    <div class="tech-stack-grid">
+                        <div class="tech-category">
+                            <h3>📱 Mobile Frontend</h3>
+                            <ul>
+                                <li><strong>Expo</strong> - React Native development platform</li>
+                                <li><strong>React Native</strong> - Cross-platform mobile framework</li>
+                                <li><strong>TypeScript</strong> - Type-safe development</li>
+                                <li><strong>expo-router</strong> - Navigation management</li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-category">
+                            <h3>🔧 Backend API</h3>
+                            <ul>
+                                <li><strong>Node.js</strong> - JavaScript runtime</li>
+                                <li><strong>Express</strong> - REST API framework</li>
+                                <li><strong>jsonwebtoken (JWT)</strong> - Authentication tokens</li>
+                                <li><strong>bcrypt</strong> - Password hashing & security</li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-category">
+                            <h3>💾 Database & Auth</h3>
+                            <ul>
+                                <li><strong>File-based JSON</strong> - Data storage (db.json)</li>
+                                <li><strong>JWT Tokens</strong> - Session management via sessionStorage</li>
+                                <li><strong>@nmsu.edu Email Verification</strong> - Campus authentication</li>
+                                <li><strong>OAuth Removed</strong> - Simplified JWT-only approach</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>Architecture Overview</h3>
+                    <p>AggieFind uses a three-tier architecture:</p>
+                    <ul>
+                        <li><strong>Frontend:</strong> React Native app via Expo for iOS/Android/Web</li>
+                        <li><strong>Backend:</strong> Express REST API handling business logic</li>
+                        <li><strong>Database:</strong> JSON file storage with JWT authentication</li>
+                    </ul>
+
+                    <h3>Team Contributions</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <h4>Srinivas Madireddy</h4>
+                            <p class="role">Backend Development</p>
+                            <ul>
+                                <li>API design & implementation</li>
+                                <li>Database architecture</li>
+                                <li>Authentication system</li>
+                            </ul>
+                        </div>
+                        <div class="team-member">
+                            <h4>Aniswar Asokkumar</h4>
+                            <p class="role">Frontend & Mobile Development</p>
+                            <ul>
+                                <li>React Native UI implementation</li>
+                                <li>User workflow design</li>
+                                <li>Mobile experience optimization</li>
+                            </ul>
+                        </div>
+                        <div class="team-member">
+                            <h4>Zarin Rahman Mohima</h4>
+                            <p class="role">UX Research & Design</p>
+                            <ul>
+                                <li>User studies (1 & 2)</li>
+                                <li>Prototype design</li>
+                                <li>Design philosophy evaluation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo & Impact Tab -->
+                <div class="tab-content" id="demo">
+                    <h2>Live Demo & Video</h2>
+                    
+                    <div class="demo-section">
+                        <h3>AggieFind in Action</h3>
+                        <p>Watch a demonstration of the core workflows:</p>
+                        
+                        <div class="video-container">
+                            <video width="100%" height="auto" controls poster="assets/my.jpg">
+                                <source src="assets/08.12.2025_00.12.43_REC.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+
+                        <h3>Key Demo Workflows</h3>
+                        <div class="demo-features">
+                            <div class="demo-step">
+                                <div class="step-number">1</div>
+                                <h4>Report Lost Item</h4>
+                                <p>Post a lost item with photos, description, and location</p>
+                            </div>
+                            <div class="demo-step">
+                                <div class="step-number">2</div>
+                                <h4>Search Found Items</h4>
+                                <p>Browse found items with advanced filters</p>
+                            </div>
+                            <div class="demo-step">
+                                <div class="step-number">3</div>
+                                <h4>Use Smart Filters</h4>
+                                <p>Filter by building, date, and item type</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Next Steps & Impact</h3>
+                    <div class="next-steps">
+                        <div class="step-box">
+                            <h4>📱 Pilot Deployment</h4>
+                            <p>Beta test by bundling dependencies and app in QR code at Corbett Center and Zuhl Library. iOS dependencies to be implemented.</p>
+                        </div>
+                        <div class="step-box">
+                            <h4>🔧 Technical Refinement</h4>
+                            <p>Accessibility audit, push notifications implementation, photo upload optimization for web app.</p>
+                        </div>
+                        <div class="step-box">
+                            <h4>🤝 Campus Integration</h4>
+                            <p>Partner with NMSU administration. Train staff to post found items, making results readily available for searching students.</p>
+                        </div>
+                    </div>
+
+                    <h3>Ready for Real-World Impact</h3>
+                    <div class="impact-statement">
+                        <p>Based on user testing and feedback, AggieFind is validated and ready for deployment:</p>
+                        <ul>
+                            <li>✅ 88.75 SUS Score (Excellent Usability)</li>
+                            <li>✅ 100% Task Success Rate</li>
+                            <li>✅ 0 Errors During User Testing</li>
+                            <li>✅ 100% Would Use the App</li>
+                            <li>✅ Clear pathway to campus integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="cta-section">
+                        <a href="https://github.com/zrmohima/aggiefind" target="_blank" class="btn btn-primary">View Full Project on GitHub →</a>
+                        <a href="index.html#projects" class="btn btn-secondary">Back to Portfolio</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Aniswar Asokkumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Tab switching functionality
+        document.querySelectorAll('.tab-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const tabId = this.getAttribute('data-tab');
+                
+                // Remove active class from all buttons and content
+                document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                this.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
