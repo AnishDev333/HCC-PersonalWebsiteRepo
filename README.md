@@ -22,12 +22,12 @@ portfolio/
 └── README.md               # This file
 ```
 
-After pulling https://github.com/AnishDev333/HCC-PersonalWebsiteRepo.git
-run : npx http-server -p 8000
-Install the required dependencies and test website at
-http://localhost:8000 on any web browser.
+-After pulling https://github.com/AnishDev333/HCC-PersonalWebsiteRepo.git
+-run : npx http-server -p 8000
+-Install the required dependencies and test website at
+-http://localhost:8000 on any web browser.
 
-Or test the website online at
+Or test the website online at https://anishdev333.github.io/HCC-PersonalWebsiteRepo/
 
 
 
